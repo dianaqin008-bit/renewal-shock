@@ -10,11 +10,10 @@ Someone who took a 5-year fixed mortgage when rates were near their lows renews 
 
 ## Findings
 
-<!-- TODO(you): this section is the point of the project. Replace it with two or
-three specific numbers you found, for example the payment change for a typical
-2021 borrower, and the renewal rate at which the payment rises by more than 30%. -->
-
-_To be written._
+- A borrower who took a $500,000 mortgage at 2.50% in 2021 and renews at 4.77% sees the monthly payment go from $2,240 to $2,729. That is $489 more each month, or 21.8%. The 4.77% is the 5-year Government of Canada bond yield on December 16, 2026 (3.27%) plus an assumed spread of 1.5 points.
+- The starting rate matters a lot. At the same 4.77% renewal rate, a borrower who started at 1.99% pays 27.7% more, and one who started at 2.99% pays 16.6% more.
+- The rate nearly doubles, but the payment rises by only about a fifth. Interest was less than half of the original payment (about $1,036 of the first $2,240), and five years of payments have already cut the balance from $500,000 to $423,190.
+- For the 2.50% borrower, the payment rises by more than 30% only if the renewal rate is above about 5.6%.
 
 ## Run it
 
@@ -67,7 +66,7 @@ All from the [Bank of Canada Valet API](https://www.bankofcanada.ca/valet/docs),
 - [x] Payment and renewal math with tests
 - [x] Live rates from the Bank of Canada
 - [x] Scenario charts
-- [ ] Write the Findings section
+- [x] Write the Findings section
 - [ ] Deploy on Streamlit Community Cloud and link it above
 - [ ] Stress test: payment as a share of income, by income decile (Statistics Canada)
 - [ ] Variable versus fixed comparison
